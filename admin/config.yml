@@ -66,6 +66,7 @@ collections:
             widget: "object"
             required: false
             fields:
+              - { label: "인스타그램 주소", name: "instagram", widget: "string", required: false }
               - { label: "페이스북 주소", name: "facebook", widget: "string", required: false }
               - { label: "네이버 카페 주소", name: "naverCafe", widget: "string", required: false }
           - label: "연동 (구글 시트 자동 기록)"
