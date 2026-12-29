@@ -153,6 +153,7 @@ function renderHeader(orgName, orgNameEn) {
 function socialLinks(social) {
   if (!social) return [];
   const links = [];
+  if (social.instagram) links.push({ href: social.instagram, label: "인스타그램" });
   if (social.facebook) links.push({ href: social.facebook, label: "페이스북" });
   if (social.naverCafe) links.push({ href: social.naverCafe, label: "네이버 카페" });
   return links;

@@ -42,6 +42,7 @@ function ddayLabel(days) {
     const links = socialLinks(site.social);
     if (links.length) {
       const descriptions = {
+        인스타그램: "교육 현장 영상과 일정 안내를 보실 수 있습니다.",
         페이스북: "연구회 소식과 활동 사진을 확인하실 수 있습니다.",
         "네이버 카페": "회원 간 자료 공유와 소통이 이루어지는 공간입니다.",
       };
