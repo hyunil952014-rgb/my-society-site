@@ -50,9 +50,20 @@ function applyBoxHtml(item, user) {
         <label class="form-label" for="apply-memo">남기실 말씀 (선택)</label>
         <textarea class="form-input" id="apply-memo" name="메모" rows="3"></textarea>
 
-        <p class="form-notice">
-          제출하신 정보는 해당 행사 운영 목적으로만 사용됩니다.
-        </p>
+        <div class="consent">
+          <p class="consent-title">개인정보 수집·이용 안내</p>
+          <ul>
+            <li>수집 항목: 이름, 소속, 연락처, 이메일, 남기실 말씀(선택)</li>
+            <li>이용 목적: 참가 신청 확인, 행사 운영과 안내</li>
+            <li>보유 기간: 행사 종료 후 1년</li>
+            <li>보관 위치: Netlify·Google 서비스(국외 서버)</li>
+            <li>동의를 거부할 수 있으며, 거부하면 참가 신청을 할 수 없습니다.</li>
+          </ul>
+          <label class="consent-check">
+            <input type="checkbox" name="privacyConsent" value="동의" required />
+            <span>[필수] 개인정보 수집·이용에 동의합니다.</span>
+          </label>
+        </div>
         <button type="submit" class="form-submit">신청하기</button>
       </form>
     </div>`;
@@ -65,13 +76,12 @@ function applyGateHtml(item) {
       <div class="apply-gate">
         <p class="apply-gate-lead">
           참가 신청은 <strong>회원 로그인 후</strong> 이 페이지에서 하실 수 있습니다.
-          회비 없이 누구나 가입하실 수 있습니다.
         </p>
         <ol class="apply-steps">
           <li>
             <span class="step-num">1</span>
             <div><strong>회원가입 신청</strong>
-              <span>이름·소속·연락처·이메일을 입력해 주세요.</span></div>
+              <span>이름·면허번호·소속·연락처·이메일을 입력해 주세요.</span></div>
           </li>
           <li>
             <span class="step-num">2</span>
