@@ -1297,3 +1297,11 @@ main section[id] {
   font-family: inherit;
 }
 .form-submit:hover { background: var(--navy-dark); }
+
+/* 가입 신청서 개인정보 동의 */
+.consent { margin-top: 20px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.85rem; }
+.consent-title { font-weight: 700; color: var(--navy); margin: 0 0 6px; }
+.consent-title-next { margin-top: 16px; }
+.consent ul { margin: 0 0 6px; padding-left: 18px; color: var(--text-muted); }
+.consent-check { display: flex; gap: 8px; align-items: flex-start; margin-top: 8px; cursor: pointer; }
+.consent-check input { margin-top: 4px; flex: none; }
